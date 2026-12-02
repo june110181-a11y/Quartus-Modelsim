@@ -1,5 +1,5 @@
 EDA Netlist Writer report for AND2
-Mon Nov 23 17:30:52 2026
+Wed Dec 02 09:44:23 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -36,7 +36,7 @@ applicable agreement for further details.
 +-------------------------------------------------------------------+
 ; EDA Netlist Writer Summary                                        ;
 +---------------------------+---------------------------------------+
-; EDA Netlist Writer Status ; Successful - Mon Nov 23 17:30:52 2026 ;
+; EDA Netlist Writer Status ; Successful - Wed Dec 02 09:44:23 2026 ;
 ; Revision Name             ; AND2                                  ;
 ; Top-level Entity Name     ; BASIC_AND2                            ;
 ; Family                    ; Cyclone II                            ;
@@ -66,16 +66,16 @@ applicable agreement for further details.
 +---------------------------------------------------------------------------------------------------+---------------------------+
 
 
-+--------------------------------------------------------------------+
-; Simulation Generated Files                                         ;
-+--------------------------------------------------------------------+
-; Generated Files                                                    ;
-+--------------------------------------------------------------------+
-; C:/Users/june1/HDL/Basic_Logic/simulation/modelsim/AND2.vo         ;
-; C:/Users/june1/HDL/Basic_Logic/simulation/modelsim/AND2_fast.vo    ;
-; C:/Users/june1/HDL/Basic_Logic/simulation/modelsim/AND2_v.sdo      ;
-; C:/Users/june1/HDL/Basic_Logic/simulation/modelsim/AND2_v_fast.sdo ;
-+--------------------------------------------------------------------+
++-----------------------------------------------------------------------------------------------+
+; Simulation Generated Files                                                                    ;
++-----------------------------------------------------------------------------------------------+
+; Generated Files                                                                               ;
++-----------------------------------------------------------------------------------------------+
+; C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/simulation/modelsim/AND2.vo         ;
+; C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/simulation/modelsim/AND2_fast.vo    ;
+; C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/simulation/modelsim/AND2_v.sdo      ;
+; C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/simulation/modelsim/AND2_v_fast.sdo ;
++-----------------------------------------------------------------------------------------------+
 
 
 +-----------------------------+
@@ -84,13 +84,13 @@ applicable agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit EDA Netlist Writer
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Mon Nov 23 17:30:52 2026
+    Info: Processing started: Wed Dec 02 09:44:22 2026
 Info: Command: quartus_eda --read_settings_files=off --write_settings_files=off AND2 -c AND2
-Info (204026): Generated files "AND2.vo", "AND2_fast.vo", "AND2_v.sdo" and "AND2_v_fast.sdo" in directory "C:/Users/june1/HDL/Basic_Logic/simulation/modelsim/" for EDA simulation tool
+Info (204026): Generated files "AND2.vo", "AND2_fast.vo", "AND2_v.sdo" and "AND2_v_fast.sdo" in directory "C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/simulation/modelsim/" for EDA simulation tool
 Info: Quartus II 64-Bit EDA Netlist Writer was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4542 megabytes
-    Info: Processing ended: Mon Nov 23 17:30:52 2026
-    Info: Elapsed time: 00:00:00
+    Info: Peak virtual memory: 4559 megabytes
+    Info: Processing ended: Wed Dec 02 09:44:23 2026
+    Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:00
 
 

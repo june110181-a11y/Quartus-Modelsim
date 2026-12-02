@@ -1,0 +1,46 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\june1\Quartus-Modelsim\Project_Files\Basic_Logic\simulation\modelsim
+vBASIC_AND2
+IPh`NmEb:]aVM;:9S:]bnU2
+V^2DMFXSVeCZGCZkLmQzeX3
+Z1 dC:\Users\june1\Quartus-Modelsim\Project_Files\Basic_Logic\simulation\modelsim
+w1796172263
+8AND2_fast.vo
+FAND2_fast.vo
+L0 31
+Z2 OV;L;10.1d;51
+r1
+31
+o-vlog01compat -work work -O0
+n@b@a@s@i@c_@a@n@d2
+!i10b 1
+!s100 O1QM5ic;=XD[53^Nh6GM11
+!s85 0
+!s108 1796173675.107000
+!s107 AND2_fast.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|AND2_fast.vo|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+. -O0
+vtb_BASIC_AND2
+!i10b 1
+!s100 nnjcf<QeGI>e<dkOf=2^o2
+IQi?F0BzRCjb>JVnRK[V6a0
+VURBKX8fU[R;Q4Zbgl2IBD2
+R1
+w1796173408
+8C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/tb_BASIC_AND2.v
+FC:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/tb_BASIC_AND2.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1796173675.240000
+!s107 C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/tb_BASIC_AND2.v|
+!s90 -reportprogress|300|-work|work|C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/tb_BASIC_AND2.v|
+!s101 -O0
+o-work work -O0
+ntb_@b@a@s@i@c_@a@n@d2

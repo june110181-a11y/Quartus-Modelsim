@@ -1,6 +1,6 @@
 vendor_name = ModelSim
-source_file = 1, C:/Users/june1/HDL/Basic_Logic/BASIC_AND2.v
-source_file = 1, C:/Users/june1/HDL/Basic_Logic/db/AND2.cbx.xml
+source_file = 1, C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/BASIC_AND2.v
+source_file = 1, C:/Users/june1/Quartus-Modelsim/Project_Files/Basic_Logic/db/AND2.cbx.xml
 design_name = BASIC_AND2
 instance = comp, \A~I , A, BASIC_AND2, 1
 instance = comp, \B~I , B, BASIC_AND2, 1
